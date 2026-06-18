@@ -1,6 +1,6 @@
 # Plataforma RSVP Serverless - Gestión de Eventos
 
-Una aplicación web de extremo a extremo (End-to-End) desarrollada para gestionar la confirmación de asistencia a un evento privado. Diseñada con un enfoque "Mobile-First", arquitectura Serverless y una interfaz de usuario (UI) minimalista y altamente optimizada.
+Una aplicación web de extremo a extremo (End-to-End) desarrollada para gestionar la confirmación de asistencia a un evento privado. Diseñada con un enfoque "Mobile-First", arquitectura Serverless y una interfaz de usuario minimalista y altamente optimizada.
 
 ## Características Principales
 
