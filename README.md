@@ -1,4 +1,4 @@
-# 🎈 Plataforma RSVP Serverless - Gestión de Eventos
+# Plataforma RSVP Serverless - Gestión de Eventos
 
 Una aplicación web de extremo a extremo (End-to-End) desarrollada para gestionar la confirmación de asistencia a un evento privado. Diseñada con un enfoque "Mobile-First", arquitectura Serverless y una interfaz de usuario (UI) minimalista y altamente optimizada.
 
@@ -12,7 +12,7 @@ Una aplicación web de extremo a extremo (End-to-End) desarrollada para gestiona
 *   **Integración de Geolocalización:** Implementación de un Call to Action (CTA) interactivo que enlaza directamente con la API web de Google Maps para facilitar la navegación de los usuarios hacia el lugar del evento.
 *   **Seguridad y RLS:** Configuración de políticas de Seguridad a Nivel de Fila (Row Level Security) en la base de datos para garantizar que el cliente web solo tenga permisos de inserción (INSERT), protegiendo la privacidad de los datos de todos los invitados.
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 *   **Frontend:** HTML5 semántico, CSS3 puro (Grid/Flexbox) y JavaScript (Vanilla ES6+).
 *   **Backend & Base de Datos:** Supabase (PostgreSQL, GoTrue, PostgREST).
